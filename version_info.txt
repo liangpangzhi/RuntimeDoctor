@@ -1,0 +1,34 @@
+# UTF-8
+#
+# Windows PE 版本资源：RuntimeDoctor
+# 作者: liangpangzhi
+#
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(3, 6, 0, 0),
+    prodvers=(3, 6, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('080404b0', [
+        StringStruct('CompanyName', 'liangpangzhi'),
+        StringStruct('FileDescription', '运行库检测与修复工具 (内网离线版)'),
+        StringStruct('FileVersion', '3.6.0.0'),
+        StringStruct('InternalName', 'RuntimeDoctor'),
+        StringStruct('LegalCopyright', 'Copyright (C) 2026 liangpangzhi'),
+        StringStruct('OriginalFilename', 'RuntimeDoctor.exe'),
+        StringStruct('ProductName', 'RuntimeDoctor 运行库检测与修复工具'),
+        StringStruct('ProductVersion', '3.6.0.0'),
+        StringStruct('Author', 'liangpangzhi'),
+        StringStruct('Comments', '离线扫描并修复 VC++/DirectX/.NET/DLL/字体缺失，作者 liangpangzhi')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])])
+  ]
+)

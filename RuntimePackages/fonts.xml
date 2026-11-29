@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 离线字体清单: file=文件(Fonts/下) regname=注册表登记名 display=显示名 group=分组 -->
+<fonts>
+  <font file="simsun.ttc" regname="SimSun &amp; NSimSun (TrueType)" display="宋体 / 新宋体" group="gongwen" />
+  <font file="simhei.ttf" regname="SimHei (TrueType)" display="黑体" group="gongwen" />
+  <font file="simkai.ttf" regname="KaiTi (TrueType)" display="楷体_GB2312" group="gongwen" />
+  <font file="simfang.ttf" regname="FangSong (TrueType)" display="仿宋_GB2312" group="gongwen" />
+  <font file="simsunb.ttf" regname="SimSun-ExtB (TrueType)" display="宋体扩展B" group="gongwen" />
+  <font file="msyh.ttc" regname="Microsoft YaHei (TrueType)" display="微软雅黑" group="gongwen" />
+  <font file="msyhbd.ttc" regname="Microsoft YaHei Bold (TrueType)" display="微软雅黑粗体" group="gongwen" />
+  <font file="msyhl.ttc" regname="Microsoft YaHei Light (TrueType)" display="微软雅黑细体" group="gongwen" />
+  <font file="FZXBSJW.TTF" regname="方正小标宋简体 (TrueType)" display="方正小标宋简体" group="gongwen" />
+  <font file="FZFSJW.TTF" regname="方正仿宋简体 (TrueType)" display="方正仿宋简体" group="gongwen" />
+  <font file="FZHTJW.TTF" regname="方正黑体简体 (TrueType)" display="方正黑体简体" group="gongwen" />
+  <font file="FZKTJW.TTF" regname="方正楷体简体 (TrueType)" display="方正楷体简体" group="gongwen" />
+  <font file="FZSSJW.TTF" regname="方正书宋简体 (TrueType)" display="方正书宋简体" group="gongwen" />
+  <font file="FZLSJW.TTF" regname="方正隶书简体 (TrueType)" display="方正隶书简体" group="gongwen" />
+  <font file="FZWBJW.TTF" regname="方正魏碑简体 (TrueType)" display="方正魏碑简体" group="gongwen" />
+  <font file="FZLTDHJW.TTF" regname="方正兰亭大黑简体 (TrueType)" display="方正兰亭大黑简体" group="gongwen" />
+  <font file="方正仿宋_GBK.TTF" regname="方正仿宋_GBK (TrueType)" display="方正仿宋_GBK" group="gongwen" />
+  <font file="方正楷体_GBK.TTF" regname="方正楷体_GBK (TrueType)" display="方正楷体_GBK" group="gongwen" />
+  <font file="方正黑体_GBK.TTF" regname="方正黑体_GBK (TrueType)" display="方正黑体_GBK" group="gongwen" />
+  <font file="方正兰亭粗黑_GBK.TTF" regname="方正兰亭粗黑_GBK (TrueType)" display="方正兰亭粗黑_GBK" group="gongwen" />
+  <font file="Noto Sans SC (TrueType).otf" regname="Noto Sans SC (TrueType)" display="思源黑体 / Noto Sans SC" group="guanggao" />
+  <font file="Noto Sans SC Bold (TrueType).otf" regname="Noto Sans SC Bold (TrueType)" display="思源黑体 粗体" group="guanggao" />
+  <font file="Noto Sans SC Medium (TrueType).otf" regname="Noto Sans SC Medium (TrueType)" display="思源黑体 中等" group="guanggao" />
+  <font file="NotoSansSC-VF.ttf" regname="Noto Sans SC VF (TrueType)" display="思源黑体 可变字体" group="guanggao" />
+  <font file="NotoSerifSC-VF.ttf" regname="Noto Serif SC (TrueType)" display="思源宋体 可变字体" group="guanggao" />
+  <font file="Source Han Serif SC Heavy (TrueType).ttf" regname="Source Han Serif SC Heavy (TrueType)" display="思源宋体 Heavy" group="guanggao" />
+  <font file="yyb.ttf" regname="yyb (TrueType)" display="yyb 广告字体" group="guanggao" />
+  <font file="PhonepadTwo_dup.ttf" regname=".PhonepadTwo (TrueType)" display="PhonepadTwo" group="english" />
+  <font file="PingFang_dup.ttc" regname="PingFang HK (TrueType)" display="PingFang" group="guanggao" />
+  <font file="台湾明体_dup.TTF" regname="cwTeXMing (TrueType)" display="台湾明体" group="gongwen" />
+  <font file="字体传奇特战体-免费商用_dup.ttf" regname="ziticqtezhanti (TrueType)" display="字体传奇特战体-免费商用" group="guanggao" />
+  <font file="安卓标准中文字体_dup.TTF" regname="Droid Sans Fallback (TrueType)" display="安卓标准中文字体" group="gongwen" />
+  <font file="文鼎PL细上海宋_dup.TTF" regname="AR PL ShanHeiSun Uni (TrueType)" display="文鼎PL细上海宋" group="gongwen" />
+  <font file="斗鱼追光体_dup.otf" regname="DOUYU Font (OpenType)" display="斗鱼追光体" group="guanggao" />
+  <font file="Alibaba-PuHuiTi-Bold_AlibabaPuH.ttf" regname="Alibaba PuHuiTi (TrueType)" display="Alibaba-PuHuiTi-Bold" group="guanggao" />
+  <font file="Alibaba-PuHuiTi-Heavy_AlibabaPuH.ttf" regname="Alibaba PuHuiTi (TrueType)" display="Alibaba-PuHuiTi-Heavy" group="guanggao" />
+  <font file="Alibaba-PuHuiTi-Light_AlibabaPuH.ttf" regname="Alibaba PuHuiTi (TrueType)" display="Alibaba-PuHuiTi-Light" group="guanggao" />
+  <font file="Alibaba-PuHuiTi-Medium_AlibabaPuH.ttf" regname="Alibaba PuHuiTi (TrueType)" display="Alibaba-PuHuiTi-Medium" group="guanggao" />
+  <font file="Alibaba-PuHuiTi-Regular_AlibabaPuH.ttf" regname="Alibaba PuHuiTi (TrueType)" display="Alibaba-PuHuiTi-Regular" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-105-Heavy_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-105-Heavy" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-115-Black_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-115-Black" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-35-Thin_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-35-Thin" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-45-Light_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-45-Light" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-55-Regular_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-55-Regular" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-65-Medium_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-65-Medium" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-75-SemiBold_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-75-SemiBold" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-85-Bold_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-85-Bold" group="guanggao" />
+  <font file="AlibabaPuHuiTi-2-95-ExtraBold_AlibabaPuH.ttf" regname="Alibaba PuHuiTi 2.0 (TrueType)" display="AlibabaPuHuiTi-2-95-ExtraBold" group="guanggao" />
+  <font file="书体坊赵九江钢笔行书_A公文常用字体.TTF" regname="?????????? (TrueType)" display="书体坊赵九江钢笔行书" group="gongwen" />
+  <font file="仿宋_GB2312_A公文常用字体.ttf" regname="FangSong_GB2312 (TrueType)" display="仿宋_GB2312" group="gongwen" />
+  <font file="公章刻字字体_A公文常用字体.ttf" regname="ChangFangSong (TrueType)" display="公章刻字字体" group="gongwen" />
+  <font file="华文中宋_A公文常用字体.ttf" regname="STZhongsong (TrueType)" display="华文中宋" group="gongwen" />
+  <font file="华文细黑_A公文常用字体.TTF" regname="STXihei (TrueType)" display="华文细黑" group="gongwen" />
+  <font file="幼圆_A公文常用字体.TTF" regname="YouYuan (TrueType)" display="幼圆" group="gongwen" />
+  <font file="方正书宋_GBK_A公文常用字体.ttf" regname="FZShuSong-Z01 (TrueType)" display="方正书宋_GBK" group="gongwen" />
+  <font file="方正小标宋_GBK_A公文常用字体.TTF" regname="FZXiaoBiaoSong-B05 (TrueType)" display="方正小标宋_GBK" group="gongwen" />
+  <font file="方正小标宋简体_A公文常用字体.ttf" regname="FZXiaoBiaoSong-B05S (TrueType)" display="方正小标宋简体" group="gongwen" />
+  <font file="方正美黑_GBK_A公文常用字体.ttf" regname="FZMeiHei-M07 (TrueType)" display="方正美黑_GBK" group="gongwen" />
+  <font file="方正隶书_GBK_A公文常用字体.ttf" regname="FZLiShu-S01 (TrueType)" display="方正隶书_GBK" group="gongwen" />
+  <font file="方正魏碑_GBK_A公文常用字体.ttf" regname="FZWeiBei-S03 (TrueType)" display="方正魏碑_GBK" group="gongwen" />
+  <font file="楷体_GB2312 _A公文常用字体.ttf" regname="KaiTi_GB2312 (TrueType)" display="楷体_GB2312 " group="gongwen" />
+  <font file="jf-openhuninn-1.1_open粉圆.ttf" regname="jf-openhuninn-1.1 (TrueType)" display="jf-openhuninn-1.1" group="guanggao" />
+  <font file="OPPOSans-B_opposans.ttf" regname="OPPOSans (TrueType)" display="OPPOSans-B" group="guanggao" />
+  <font file="OPPOSans-H_opposans.ttf" regname="OPPOSans (TrueType)" display="OPPOSans-H" group="guanggao" />
+  <font file="OPPOSans-L_opposans.ttf" regname="OPPOSans (TrueType)" display="OPPOSans-L" group="guanggao" />
+  <font file="OPPOSans-M_opposans.ttf" regname="OPPOSans (TrueType)" display="OPPOSans-M" group="guanggao" />
+  <font file="OPPOSans-R_opposans.ttf" regname="OPPOSans (TrueType)" display="OPPOSans-R" group="guanggao" />
+  <font file="Silver_Unifont点阵黑.ttf" regname="Silver (TrueType)" display="Silver" group="pixian" />
+  <font file="Unifont点阵黑13.0.01_Unifont点阵黑.ttf" regname="Unifont (TrueType)" display="Unifont点阵黑13.0.01" group="pixian" />
+  <font file="I.Ming-7.00_一点明体.ttf" regname="I.Ming (TrueType)" display="I.Ming-7.00" group="gongwen" />
+  <font file="I.MingCP-7.00_一点明体.ttf" regname="I.MingCP (TrueType)" display="I.MingCP-7.00" group="gongwen" />
+  <font file="I.MingVar-7.00_一点明体.ttf" regname="I.MingVar (TrueType)" display="I.MingVar-7.00" group="gongwen" />
+  <font file="I.MingVarCP-7.00_一点明体.ttf" regname="I.MingVarCP (TrueType)" display="I.MingVarCP-7.00" group="gongwen" />
+  <font file="IPix_中文像素字体.ttf" regname="IPix (TrueType)" display="IPix" group="pixian" />
+  <font file="书体坊安景臣钢笔行书_书体坊字体8款.TTF" regname="?????????? (TrueType)" display="书体坊安景臣钢笔行书" group="gongwen" />
+  <font file="书体坊王学勤钢笔行书_书体坊字体8款.TTF" regname="?????????? (TrueType)" display="书体坊王学勤钢笔行书" group="gongwen" />
+  <font file="书体坊硬笔行书_书体坊字体8款.TTF" regname="???????3500 (TrueType)" display="书体坊硬笔行书" group="gongwen" />
+  <font file="书体坊禚效锋行草体_书体坊字体8款.TTF" regname="????????? (TrueType)" display="书体坊禚效锋行草体" group="gongwen" />
+  <font file="书体坊郭小语钢笔楷体_书体坊字体8款.TTF" regname="?????????? (TrueType)" display="书体坊郭小语钢笔楷体" group="gongwen" />
+  <font file="书体坊雪纯体_书体坊字体8款.TTF" regname="??????3500 (TrueType)" display="书体坊雪纯体" group="gongwen" />
+  <font file="書體坊顏體㊣_书体坊字体8款.TTF" regname="?????? (TrueType)" display="書體坊顏體㊣" group="gongwen" />
+  <font file="仓耳与墨W01_仓耳与墨.ttf" regname="TsangerYuMo (TrueType)" display="仓耳与墨W01" group="guanggao" />
+  <font file="仓耳与墨W02_仓耳与墨.ttf" regname="TsangerYuMo (TrueType)" display="仓耳与墨W02" group="guanggao" />
+  <font file="仓耳与墨W03_仓耳与墨.ttf" regname="TsangerYuMo (TrueType)" display="仓耳与墨W03" group="guanggao" />
+  <font file="仓耳与墨W04_仓耳与墨.ttf" regname="TsangerYuMo (TrueType)" display="仓耳与墨W04" group="guanggao" />
+  <font file="仓耳与墨W05_仓耳与墨.ttf" regname="TsangerYuMo (TrueType)" display="仓耳与墨W05" group="guanggao" />
+  <font file="仓耳小丸子_仓耳小丸子.ttf" regname="TsangerXWZ (TrueType)" display="仓耳小丸子" group="guanggao" />
+  <font file="仓耳舒圆体W01_仓耳舒圆.ttf" regname="TsangerShuYuanT (TrueType)" display="仓耳舒圆体W01" group="guanggao" />
+  <font file="仓耳舒圆体W02_仓耳舒圆.ttf" regname="TsangerShuYuanT (TrueType)" display="仓耳舒圆体W02" group="guanggao" />
+  <font file="仓耳舒圆体W03_仓耳舒圆.ttf" regname="TsangerShuYuanT (TrueType)" display="仓耳舒圆体W03" group="guanggao" />
+  <font file="仓耳舒圆体W04_仓耳舒圆.ttf" regname="TsangerShuYuanT (TrueType)" display="仓耳舒圆体W04" group="guanggao" />
+  <font file="仓耳舒圆体W05_仓耳舒圆.ttf" regname="TsangerShuYuanT (TrueType)" display="仓耳舒圆体W05" group="guanggao" />
+  <font file="仓耳非白W01_仓耳非白.ttf" regname="TsangerFeiBai (TrueType)" display="仓耳非白W01" group="guanggao" />
+  <font file="仓耳非白W02_仓耳非白.ttf" regname="TsangerFeiBai (TrueType)" display="仓耳非白W02" group="guanggao" />
+  <font file="仓耳非白W03_仓耳非白.ttf" regname="TsangerFeiBai (TrueType)" display="仓耳非白W03" group="guanggao" />
+  <font file="仓耳非白W04_仓耳非白.ttf" regname="TsangerFeiBai (TrueType)" display="仓耳非白W04" group="guanggao" />
+  <font file="仓耳非白W05_仓耳非白.ttf" regname="TsangerFeiBai (TrueType)" display="仓耳非白W05" group="guanggao" />
+  <font file="优设好身体_优设标题黑.ttf" regname="YOUSHEhaoshenti (TrueType)" display="优设好身体" group="guanggao" />
+  <font file="优设标题黑_优设标题黑.ttf" regname="YouSheBiaoTiHei (TrueType)" display="优设标题黑" group="guanggao" />
+  <font file="台湾全字库正宋体_全字库3款.TTF" regname="TW-Sung (TrueType)" display="台湾全字库正宋体" group="gongwen" />
+  <font file="台湾全字库正楷体_全字库3款.TTF" regname="TW-Kai (TrueType)" display="台湾全字库正楷体" group="gongwen" />
+  <font file="台湾全字库说文解字_全字库3款.TTF" regname="EBAS (TrueType)" display="台湾全字库说文解字" group="gongwen" />
+  <font file="刻石录明体_刻石录字体3款.TTF" regname="I.Ming (TrueType)" display="刻石录明体" group="gongwen" />
+  <font file="刻石录明体异体_刻石录字体3款.TTF" regname="I.MingVar (TrueType)" display="刻石录明体异体" group="gongwen" />
+  <font file="刻石录明体标点置中_刻石录字体3款.TTF" regname="I.MingCP (TrueType)" display="刻石录明体标点置中" group="gongwen" />
+  <font file="刻石录钢笔鹤体_刻石录字体3款.TTF" regname="I.PenCrane-B (TrueType)" display="刻石录钢笔鹤体" group="gongwen" />
+  <font file="刻石录颜体_刻石录字体3款.TTF" regname="I.Ngaan (TrueType)" display="刻石录颜体" group="gongwen" />
+  <font file="包图小白体_包图小白体.ttf" regname="baotuxiaobaiti (TrueType)" display="包图小白体" group="guanggao" />
+  <font file="华文新魏_华文字体4款.TTF" regname="STXinwei (TrueType)" display="华文新魏" group="gongwen" />
+  <font file="华文琥珀_华文字体4款.TTF" regname="STHupo (TrueType)" display="华文琥珀" group="gongwen" />
+  <font file="华文行楷_华文字体4款.TTF" regname="STXingkai (TrueType)" display="华文行楷" group="gongwen" />
+  <font file="华文隶书_华文字体4款.TTF" regname="STLiti (TrueType)" display="华文隶书" group="gongwen" />
+  <font file="ZhuoJianGanLanJianTi-Regular_卓健橄榄简体.ttf" regname="ZhuoJianGanLanJianTi (TrueType)" display="ZhuoJianGanLanJianTi-Regular" group="guanggao" />
+  <font file="台湾教育部标准宋体_台湾教育部标准字体3.TTF" regname="MOESongUN (TrueType)" display="台湾教育部标准宋体" group="gongwen" />
+  <font file="台湾教育部标准楷书_台湾教育部标准字体3.TTF" regname="TW-MOE-Std-Kai (TrueType)" display="台湾教育部标准楷书" group="gongwen" />
+  <font file="台湾教育部标准隶书_台湾教育部标准字体3.TTF" regname="DFSTDLI (TrueType)" display="台湾教育部标准隶书" group="gongwen" />
+  <font file="峰广明锐体_峰广明锐体.ttf" regname="FengGuangMingRui (TrueType)" display="峰广明锐体" group="guanggao" />
+  <font file="仿宋_GB2312 by lhaix_常用公文字体.ttf" regname="FangSong_GB2312 (TrueType)" display="仿宋_GB2312 by lhaix" group="gongwen" />
+  <font file="仿宋_GB2312 by 毛远济_常用公文字体.ttf" regname="FangSong_GB2312 (TrueType)" display="仿宋_GB2312 by 毛远济" group="gongwen" />
+  <font file="华文细黑_常用公文字体_1.ttf" regname="STXihei (TrueType)" display="华文细黑" group="gongwen" />
+  <font file="方正书宋_GBK_常用公文字体_1.TTF" regname="FZShuSong-Z01 (TrueType)" display="方正书宋_GBK" group="gongwen" />
+  <font file="方正仿宋_GBK_常用公文字体_1.TTF" regname="FZFangSong-Z02 (TrueType)" display="方正仿宋_GBK" group="gongwen" />
+  <font file="方正兰亭大黑_GBK_常用公文字体.TTF" regname="FZLanTingHei-EB-GBK (TrueType)" display="方正兰亭大黑_GBK" group="gongwen" />
+  <font file="方正小标宋_GB18030_常用公文字体.otf" regname="FZXiaoBiaoSong_GB18030 (OpenType)" display="方正小标宋_GB18030" group="gongwen" />
+  <font file="方正小标宋_GBK_常用公文字体_1.TTF" regname="FZXiaoBiaoSong-B05 (TrueType)" display="方正小标宋_GBK" group="gongwen" />
+  <font file="方正楷体_GBK_常用公文字体_1.TTF" regname="FZKai-Z03 (TrueType)" display="方正楷体_GBK" group="gongwen" />
+  <font file="方正硬笔楷书简体_常用公文字体.ttf" regname="FZYingBiKaiShu-S15S (TrueType)" display="方正硬笔楷书简体" group="gongwen" />
+  <font file="方正隶书_GBK_常用公文字体_1.TTF" regname="FZLiShu-S01 (TrueType)" display="方正隶书_GBK" group="gongwen" />
+  <font file="方正魏碑_GBK_常用公文字体_1.TTF" regname="FZWeiBei-S03 (TrueType)" display="方正魏碑_GBK" group="gongwen" />
+  <font file="方正黑体_GBK_常用公文字体_1.TTF" regname="FZHei-B01 (TrueType)" display="方正黑体_GBK" group="gongwen" />
+  <font file="楷体_GB2312 by lhaix_常用公文字体.ttf" regname="KaiTi (TrueType)" display="楷体_GB2312 by lhaix" group="gongwen" />
+  <font file="楷体_GB2312 by 毛远济_常用公文字体.ttf" regname="KaiTi_GB2312 (TrueType)" display="楷体_GB2312 by 毛远济" group="gongwen" />
+  <font file="PangMenZhengDaoBiaoTiTi-1_庞门正道.ttf" regname="PangMenZhengDao (TrueType)" display="PangMenZhengDaoBiaoTiTi-1" group="guanggao" />
+  <font file="PangMenZhengDaoCuShuTi-2_庞门正道.ttf" regname="PangMenZhengDao-Cu (TrueType)" display="PangMenZhengDaoCuShuTi-2" group="guanggao" />
+  <font file="PangMenZhengDaoXiXianTi-2_庞门正道.ttf" regname="PangMenZhengDao-XiXian (TrueType)" display="PangMenZhengDaoXiXianTi-2" group="guanggao" />
+  <font file="庞门正道标题体_庞门正道.TTF" regname="PangMenZhengDao (TrueType)" display="庞门正道标题体" group="guanggao" />
+  <font file="庞门正道标题体3.0_庞门正道.ttf" regname="PangMenZhengDao-3 (TrueType)" display="庞门正道标题体3.0" group="guanggao" />
+  <font file="庞门正道粗书体6.0_庞门正道.ttf" regname="PangMenZhengDao-Cu6.0 (TrueType)" display="庞门正道粗书体6.0" group="guanggao" />
+  <font file="庞门正道轻松体_庞门正道.otf" regname="Pangmenzhengdaoqingsongti (OpenType)" display="庞门正道轻松体" group="guanggao" />
+  <font file="SourceHanSerifCN-Bold_思源宋体.otf" regname="Source Han Serif CN (OpenType)" display="SourceHanSerifCN-Bold" group="guanggao" />
+  <font file="SourceHanSerifCN-ExtraLight_思源宋体.otf" regname="Source Han Serif CN (OpenType)" display="SourceHanSerifCN-ExtraLight" group="guanggao" />
+  <font file="SourceHanSerifCN-Heavy_思源宋体.otf" regname="Source Han Serif CN (OpenType)" display="SourceHanSerifCN-Heavy" group="guanggao" />
+  <font file="SourceHanSerifCN-Light_思源宋体.otf" regname="Source Han Serif CN (OpenType)" display="SourceHanSerifCN-Light" group="guanggao" />
+  <font file="SourceHanSerifCN-Medium_思源宋体.otf" regname="Source Han Serif CN (OpenType)" display="SourceHanSerifCN-Medium" group="guanggao" />
+  <font file="SourceHanSerifCN-Regular_思源宋体.otf" regname="Source Han Serif CN (OpenType)" display="SourceHanSerifCN-Regular" group="guanggao" />
+  <font file="SourceHanSerifCN-SemiBold_思源宋体.otf" regname="Source Han Serif CN (OpenType)" display="SourceHanSerifCN-SemiBold" group="guanggao" />
+  <font file="GenShinGothic-Bold_思源真黑体.ttf" regname="Gen Shin Gothic (TrueType)" display="GenShinGothic-Bold" group="guanggao" />
+  <font file="GenShinGothic-ExtraLight_思源真黑体.ttf" regname="Gen Shin Gothic (TrueType)" display="GenShinGothic-ExtraLight" group="guanggao" />
+  <font file="GenShinGothic-Heavy_思源真黑体.ttf" regname="Gen Shin Gothic (TrueType)" display="GenShinGothic-Heavy" group="guanggao" />
+  <font file="GenShinGothic-Light_思源真黑体.ttf" regname="Gen Shin Gothic (TrueType)" display="GenShinGothic-Light" group="guanggao" />
+  <font file="GenShinGothic-Medium_思源真黑体.ttf" regname="Gen Shin Gothic (TrueType)" display="GenShinGothic-Medium" group="guanggao" />
+  <font file="GenShinGothic-Monospace-Bold_思源真黑体.ttf" regname="Gen Shin Gothic Monospace (TrueType)" display="GenShinGothic-Monospace-Bold" group="guanggao" />
+  <font file="GenShinGothic-Monospace-ExtraLight_思源真黑体.ttf" regname="Gen Shin Gothic Monospace (TrueType)" display="GenShinGothic-Monospace-ExtraLight" group="guanggao" />
+  <font file="GenShinGothic-Monospace-Heavy_思源真黑体.ttf" regname="Gen Shin Gothic Monospace (TrueType)" display="GenShinGothic-Monospace-Heavy" group="guanggao" />
+  <font file="GenShinGothic-Monospace-Light_思源真黑体.ttf" regname="Gen Shin Gothic Monospace (TrueType)" display="GenShinGothic-Monospace-Light" group="guanggao" />
+  <font file="GenShinGothic-Monospace-Medium_思源真黑体.ttf" regname="Gen Shin Gothic Monospace (TrueType)" display="GenShinGothic-Monospace-Medium" group="guanggao" />
+  <font file="GenShinGothic-Monospace-Normal_思源真黑体.ttf" regname="Gen Shin Gothic Monospace (TrueType)" display="GenShinGothic-Monospace-Normal" group="guanggao" />
+  <font file="GenShinGothic-Monospace-Regular_思源真黑体.ttf" regname="Gen Shin Gothic Monospace (TrueType)" display="GenShinGothic-Monospace-Regular" group="guanggao" />
+  <font file="GenShinGothic-Normal_思源真黑体.ttf" regname="Gen Shin Gothic (TrueType)" display="GenShinGothic-Normal" group="guanggao" />
+  <font file="GenShinGothic-P-Bold_思源真黑体.ttf" regname="Gen Shin Gothic P (TrueType)" display="GenShinGothic-P-Bold" group="guanggao" />
+  <font file="GenShinGothic-P-ExtraLight_思源真黑体.ttf" regname="Gen Shin Gothic P (TrueType)" display="GenShinGothic-P-ExtraLight" group="guanggao" />
+  <font file="GenShinGothic-P-Heavy_思源真黑体.ttf" regname="Gen Shin Gothic P (TrueType)" display="GenShinGothic-P-Heavy" group="guanggao" />
+  <font file="GenShinGothic-P-Light_思源真黑体.ttf" regname="Gen Shin Gothic P (TrueType)" display="GenShinGothic-P-Light" group="guanggao" />
+  <font file="GenShinGothic-P-Medium_思源真黑体.ttf" regname="Gen Shin Gothic P (TrueType)" display="GenShinGothic-P-Medium" group="guanggao" />
+  <font file="GenShinGothic-P-Normal_思源真黑体.ttf" regname="Gen Shin Gothic P (TrueType)" display="GenShinGothic-P-Normal" group="guanggao" />
+  <font file="GenShinGothic-P-Regular_思源真黑体.ttf" regname="Gen Shin Gothic P (TrueType)" display="GenShinGothic-P-Regular" group="guanggao" />
+  <font file="GenShinGothic-Regular_思源真黑体.ttf" regname="Gen Shin Gothic (TrueType)" display="GenShinGothic-Regular" group="guanggao" />
+  <font file="SourceHanSansCN-Bold_思源黑体.otf" regname="Source Han Sans CN (OpenType)" display="SourceHanSansCN-Bold" group="guanggao" />
+  <font file="SourceHanSansCN-ExtraLight_思源黑体.otf" regname="Source Han Sans CN (OpenType)" display="SourceHanSansCN-ExtraLight" group="guanggao" />
+  <font file="SourceHanSansCN-Heavy_思源黑体.otf" regname="Source Han Sans CN (OpenType)" display="SourceHanSansCN-Heavy" group="guanggao" />
+  <font file="SourceHanSansCN-Light_思源黑体.otf" regname="Source Han Sans CN (OpenType)" display="SourceHanSansCN-Light" group="guanggao" />
+  <font file="SourceHanSansCN-Medium_思源黑体.otf" regname="Source Han Sans CN (OpenType)" display="SourceHanSansCN-Medium" group="guanggao" />
+  <font file="SourceHanSansCN-Normal_思源黑体.otf" regname="Source Han Sans CN (OpenType)" display="SourceHanSansCN-Normal" group="guanggao" />
+  <font file="SourceHanSansCN-Regular_思源黑体.otf" regname="Source Han Sans CN (OpenType)" display="SourceHanSansCN-Regular" group="guanggao" />
+  <font file="Yozai-Bold_悠哉字体.ttf" regname="Yozai (TrueType)" display="Yozai-Bold" group="guanggao" />
+  <font file="Yozai-Light_悠哉字体.ttf" regname="Yozai (TrueType)" display="Yozai-Light" group="guanggao" />
+  <font file="Yozai-Medium_悠哉字体.ttf" regname="Yozai (TrueType)" display="Yozai-Medium" group="guanggao" />
+  <font file="Yozai-Regular_悠哉字体.ttf" regname="Yozai (TrueType)" display="Yozai-Regular" group="guanggao" />
+  <font file="HCSZT-Regular_手写字体.ttf" regname="HCSZT (TrueType)" display="HCSZT-Regular" group="shouxie" />
+  <font file="Muyao-Softbrush_手写字体.ttf" regname="Muyao-Softbrush (TrueType)" display="Muyao-Softbrush" group="shouxie" />
+  <font file="中山行书百年纪念版_手写字体.ttf" regname="Sun Yat-sen Hsingshu (TrueType)" display="中山行书百年纪念版" group="shouxie" />
+  <font file="司马彦简行修正版_手写字体.ttf" regname="???????? (TrueType)" display="司马彦简行修正版" group="shouxie" />
+  <font file="孙运和酷楷_手写字体.ttf" regname="????? (TrueType)" display="孙运和酷楷" group="shouxie" />
+  <font file="建刚静心楷非完整版_手写字体.ttf" regname="????????? (TrueType)" display="建刚静心楷非完整版" group="shouxie" />
+  <font file="张维镜手写楷书_手写字体.ttf" regname="??????? (TrueType)" display="张维镜手写楷书" group="shouxie" />
+  <font file="梅干手写体_手写字体.ttf" regname="umeboshi (TrueType)" display="梅干手写体" group="shouxie" />
+  <font file="沐瑶随心手写体_手写字体.ttf" regname="MuyaoPleased (TrueType)" display="沐瑶随心手写体" group="shouxie" />
+  <font file="立夏手写体_手写字体.ttf" regname="????? (TrueType)" display="立夏手写体" group="shouxie" />
+  <font file="薛文轩钢笔楷体字体_手写字体.ttf" regname="??????? (TrueType)" display="薛文轩钢笔楷体字体" group="shouxie" />
+  <font file="造字工房情书体_手写字体.otf" regname="MF QingShu (Noncommercial) (OpenType)" display="造字工房情书体" group="shouxie" />
+  <font file="邢世新硬笔行书简体_手写字体.TTF" regname="XingShiXin-yinbixingshu (TrueType)" display="邢世新硬笔行书简体" group="shouxie" />
+  <font file="钟齐余好建行艺体_手写字体.TTF" regname="ZhongQi-YuHaoJian (TrueType)" display="钟齐余好建行艺体" group="shouxie" />
+  <font file="钟齐安景臣硬笔行书_手写字体.ttf" regname="AnJingCheng-Xing (TrueType)" display="钟齐安景臣硬笔行书" group="shouxie" />
+  <font file="钟齐王庆华毛笔简体_手写字体.TTF" regname="zhongqi-Wangqinghua (TrueType)" display="钟齐王庆华毛笔简体" group="shouxie" />
+  <font file="钟齐陈伟勋硬笔行书字库_手写字体.ttf" regname="chenweixun-yingxing (TrueType)" display="钟齐陈伟勋硬笔行书字库" group="shouxie" />
+  <font file="Bold_拾陆字濑户20.ttf" regname="?????2.0-1 (TrueType)" display="Bold" group="guanggao" />
+  <font file="Light_拾陆字濑户20.ttf" regname="?????2.0-1 (TrueType)" display="Light" group="guanggao" />
+  <font file="Medium_拾陆字濑户20.ttf" regname="?????2.0-1 (TrueType)" display="Medium" group="guanggao" />
+  <font file="Regular_拾陆字濑户20.ttf" regname="?????2.0-1 (TrueType)" display="Regular" group="guanggao" />
+  <font file="Thin_拾陆字濑户20.ttf" regname="?????2.0-1 (TrueType)" display="Thin" group="guanggao" />
+  <font file="濑户字体_拾陆字濑户20.TTF" regname="SetoFont (TrueType)" display="濑户字体" group="guanggao" />
+  <font file="摩登小方体_摩登小方体.ttf" regname="shetumodengxiaofangti (TrueType)" display="摩登小方体" group="guanggao" />
+  <font file="文泉驿微米黑_文泉驿字体4款.TTF" regname="WenQuanYi Micro Hei (TrueType)" display="文泉驿微米黑" group="guanggao" />
+  <font file="文泉驿正黑_文泉驿字体4款.TTF" regname="WenQuanYi Zen Hei (TrueType)" display="文泉驿正黑" group="guanggao" />
+  <font file="文泉驿等宽微米黑_文泉驿字体4款.TTF" regname="WenQuanYi Micro Hei Mono (TrueType)" display="文泉驿等宽微米黑" group="guanggao" />
+  <font file="文泉驿等宽正黑_文泉驿字体4款.TTF" regname="WenQuanYi Zen Hei Mono (TrueType)" display="文泉驿等宽正黑" group="guanggao" />
+  <font file="新蒂下午茶基本版_新蒂字体3款.TTF" regname="SentyTEA-basic (TrueType)" display="新蒂下午茶基本版" group="guanggao" />
+  <font file="新蒂小丸子小学版_新蒂字体3款.TTF" regname="SentyMARUKO-Elementary (TrueType)" display="新蒂小丸子小学版" group="guanggao" />
+  <font file="新蒂文征明简繁_新蒂字体3款.TTF" regname="SentyWEN-simplified-traditional (TrueType)" display="新蒂文征明简繁" group="guanggao" />
+  <font file="方正书宋_GBK_方正字体_1.TTF" regname="FZShuSong-Z01 (TrueType)" display="方正书宋_GBK" group="gongwen" />
+  <font file="方正书宋简体_方正字体.TTF" regname="FZShuSong-Z01S (TrueType)" display="方正书宋简体" group="gongwen" />
+  <font file="方正书宋繁体_方正字体.TTF" regname="FZShuSong-Z01T (TrueType)" display="方正书宋繁体" group="gongwen" />
+  <font file="方正仿宋_GBK_方正字体_1.TTF" regname="FZFangSong-Z02 (TrueType)" display="方正仿宋_GBK" group="gongwen" />
+  <font file="方正仿宋简体_方正字体.TTF" regname="FZFangSong-Z02S (TrueType)" display="方正仿宋简体" group="gongwen" />
+  <font file="方正仿宋繁体_方正字体.TTF" regname="FZFangSong-Z02T (TrueType)" display="方正仿宋繁体" group="gongwen" />
+  <font file="方正楷体_GBK_方正字体_1.TTF" regname="FZKai-Z03 (TrueType)" display="方正楷体_GBK" group="gongwen" />
+  <font file="方正楷体简体_方正字体.TTF" regname="FZKai-Z03S (TrueType)" display="方正楷体简体" group="gongwen" />
+  <font file="方正楷体繁体_方正字体.TTF" regname="FZKai-Z03T (TrueType)" display="方正楷体繁体" group="gongwen" />
+  <font file="方正黑体简体_方正字体.TTF" regname="FZHei-B01S (TrueType)" display="方正黑体简体" group="gongwen" />
+  <font file="方正黑体繁体_方正字体.TTF" regname="FZHei-B01T (TrueType)" display="方正黑体繁体" group="gongwen" />
+  <font file="975HazyGothicSC-Bold_朦胧黑体.ttf" regname="975 ???? (TrueType)" display="975HazyGothicSC-Bold" group="guanggao" />
+  <font file="975HazyGothicSC-Medium_朦胧黑体.ttf" regname="975HazyGothic SC (TrueType)" display="975HazyGothicSC-Medium" group="guanggao" />
+  <font file="975HazyGothicSC-Regular_朦胧黑体.ttf" regname="975 ???? (TrueType)" display="975HazyGothicSC-Regular" group="guanggao" />
+  <font file="GlowSansSC-Compressed-Bold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Compressed-Bold" group="guanggao" />
+  <font file="GlowSansSC-Compressed-Book_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Compressed-Book" group="guanggao" />
+  <font file="GlowSansSC-Compressed-ExtraBold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Compressed-ExtraBold" group="guanggao" />
+  <font file="GlowSansSC-Compressed-ExtraLight_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Compressed-ExtraLight" group="guanggao" />
+  <font file="GlowSansSC-Compressed-Light_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Compressed-Light" group="guanggao" />
+  <font file="GlowSansSC-Compressed-Medium_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Compressed-Medium" group="guanggao" />
+  <font file="GlowSansSC-Compressed-Regular_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Compressed-Regular" group="guanggao" />
+  <font file="GlowSansSC-Compressed-Thin_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Compressed-Thin" group="guanggao" />
+  <font file="GlowSansSC-Condensed-Bold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-Bold" group="guanggao" />
+  <font file="GlowSansSC-Condensed-Book_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-Book" group="guanggao" />
+  <font file="GlowSansSC-Condensed-ExtraBold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-ExtraBold" group="guanggao" />
+  <font file="GlowSansSC-Condensed-ExtraLight_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-ExtraLight" group="guanggao" />
+  <font file="GlowSansSC-Condensed-Heavy_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-Heavy" group="guanggao" />
+  <font file="GlowSansSC-Condensed-Light_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-Light" group="guanggao" />
+  <font file="GlowSansSC-Condensed-Medium_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-Medium" group="guanggao" />
+  <font file="GlowSansSC-Condensed-Regular_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-Regular" group="guanggao" />
+  <font file="GlowSansSC-Condensed-Thin_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Condensed-Thin" group="guanggao" />
+  <font file="GlowSansSC-Extended-Bold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-Bold" group="guanggao" />
+  <font file="GlowSansSC-Extended-Book_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-Book" group="guanggao" />
+  <font file="GlowSansSC-Extended-ExtraBold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-ExtraBold" group="guanggao" />
+  <font file="GlowSansSC-Extended-ExtraLight_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-ExtraLight" group="guanggao" />
+  <font file="GlowSansSC-Extended-Heavy_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-Heavy" group="guanggao" />
+  <font file="GlowSansSC-Extended-Light_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-Light" group="guanggao" />
+  <font file="GlowSansSC-Extended-Medium_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-Medium" group="guanggao" />
+  <font file="GlowSansSC-Extended-Regular_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-Regular" group="guanggao" />
+  <font file="GlowSansSC-Extended-Thin_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Extended-Thin" group="guanggao" />
+  <font file="GlowSansSC-Normal-Bold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-Bold" group="guanggao" />
+  <font file="GlowSansSC-Normal-Book_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-Book" group="guanggao" />
+  <font file="GlowSansSC-Normal-ExtraBold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-ExtraBold" group="guanggao" />
+  <font file="GlowSansSC-Normal-ExtraLight_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-ExtraLight" group="guanggao" />
+  <font file="GlowSansSC-Normal-Heavy_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-Heavy" group="guanggao" />
+  <font file="GlowSansSC-Normal-Light_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-Light" group="guanggao" />
+  <font file="GlowSansSC-Normal-Medium_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-Medium" group="guanggao" />
+  <font file="GlowSansSC-Normal-Regular_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-Regular" group="guanggao" />
+  <font file="GlowSansSC-Normal-Thin_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Normal-Thin" group="guanggao" />
+  <font file="GlowSansSC-Wide-Bold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-Bold" group="guanggao" />
+  <font file="GlowSansSC-Wide-Book_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-Book" group="guanggao" />
+  <font file="GlowSansSC-Wide-ExtraBold_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-ExtraBold" group="guanggao" />
+  <font file="GlowSansSC-Wide-ExtraLight_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-ExtraLight" group="guanggao" />
+  <font file="GlowSansSC-Wide-Heavy_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-Heavy" group="guanggao" />
+  <font file="GlowSansSC-Wide-Light_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-Light" group="guanggao" />
+  <font file="GlowSansSC-Wide-Medium_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-Medium" group="guanggao" />
+  <font file="GlowSansSC-Wide-Regular_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-Regular" group="guanggao" />
+  <font file="GlowSansSC-Wide-Thin_未来荧黑.otf" regname="Glow Sans SC (OpenType)" display="GlowSansSC-Wide-Thin" group="guanggao" />
+  <font file="杨任东竹石体-Bold_杨任东竹石体.ttf" regname="YRDZST (TrueType)" display="杨任东竹石体-Bold" group="guanggao" />
+  <font file="杨任东竹石体-Extralight_杨任东竹石体.ttf" regname="YRDZST (TrueType)" display="杨任东竹石体-Extralight" group="guanggao" />
+  <font file="杨任东竹石体-Heavy_杨任东竹石体.ttf" regname="YRDZST (TrueType)" display="杨任东竹石体-Heavy" group="guanggao" />
+  <font file="杨任东竹石体-Light_杨任东竹石体.ttf" regname="YRDZST (TrueType)" display="杨任东竹石体-Light" group="guanggao" />
+  <font file="杨任东竹石体-Medium_杨任东竹石体.ttf" regname="YRDZST (TrueType)" display="杨任东竹石体-Medium" group="guanggao" />
+  <font file="杨任东竹石体-Regular_杨任东竹石体.ttf" regname="YRDZST (TrueType)" display="杨任东竹石体-Regular" group="guanggao" />
+  <font file="杨任东竹石体-Semibold_杨任东竹石体.ttf" regname="YRDZST (TrueType)" display="杨任东竹石体-Semibold" group="guanggao" />
+  <font file="JKG-M_3_松邦12款日文字体.ttf" regname="JK Gothic M (TrueType)" display="JKG-M_3" group="riyu" />
+  <font file="mini-wakuwaku-maru_松邦12款日文字体.otf" regname="mini-wakuwaku-maru (OpenType)" display="mini-wakuwaku-maru" group="riyu" />
+  <font file="mini-wakuwaku_松邦12款日文字体.otf" regname="mini-wakuwaku (OpenType)" display="mini-wakuwaku" group="riyu" />
+  <font file="02UtsukushiFONT_松邦12款日文字体.otf" regname="02UtsukushiMincho (OpenType)" display="02UtsukushiFONT" group="riyu" />
+  <font file="ipaexm_松邦12款日文字体.ttf" regname="IPAexMincho (TrueType)" display="ipaexm" group="riyu" />
+  <font file="02UtsukushiMincho_松邦12款日文字体.ttf" regname="02UtsukushiMincho (TrueType)" display="02UtsukushiMincho" group="riyu" />
+  <font file="Kokoro_松邦12款日文字体.otf" regname="KokoroMinchoutai (OpenType)" display="Kokoro" group="riyu" />
+  <font file="KodomoRounded_松邦12款日文字体.otf" regname="KodomoRounded (OpenType)" display="KodomoRounded" group="riyu" />
+  <font file="Pigmo-00_松邦12款日文字体.otf" regname="pigmo (OpenType)" display="Pigmo-00" group="riyu" />
+  <font file="suusiki_松邦12款日文字体.ttf" regname="suusiki (TrueType)" display="suusiki" group="riyu" />
+  <font file="crayon_1_松邦12款日文字体.ttf" regname="Nagurigaki Crayon (TrueType)" display="crayon_1" group="riyu" />
+  <font file="chogokubosogothic_5_松邦12款日文字体.ttf" regname="Chogokuboso Gothic (TrueType)" display="chogokubosogothic_5" group="riyu" />
+  <font file="MasaFont-Bold_正风毛笔字体.ttf" regname="???? (TrueType)" display="MasaFont-Bold" group="shouxie" />
+  <font file="MasaFont-ExtraLight_正风毛笔字体.ttf" regname="???? (TrueType)" display="MasaFont-ExtraLight" group="shouxie" />
+  <font file="MasaFont-Light_正风毛笔字体.ttf" regname="???? (TrueType)" display="MasaFont-Light" group="shouxie" />
+  <font file="MasaFont-Medium_正风毛笔字体.ttf" regname="???? (TrueType)" display="MasaFont-Medium" group="shouxie" />
+  <font file="MasaFont-Regular_正风毛笔字体.ttf" regname="???? (TrueType)" display="MasaFont-Regular" group="shouxie" />
+  <font file="江城圆体 200W_江城圆体.ttf" regname="JiangChengYuanTi (TrueType)" display="江城圆体 200W" group="guanggao" />
+  <font file="江城圆体 300W_江城圆体.ttf" regname="JiangChengYuanTi (TrueType)" display="江城圆体 300W" group="guanggao" />
+  <font file="江城圆体 400W_江城圆体.ttf" regname="JiangChengYuanTi (TrueType)" display="江城圆体 400W" group="guanggao" />
+  <font file="江城圆体 500W_江城圆体.ttf" regname="JiangChengYuanTi (TrueType)" display="江城圆体 500W" group="guanggao" />
+  <font file="江城圆体 600W_江城圆体.ttf" regname="JiangChengYuanTi (TrueType)" display="江城圆体 600W" group="guanggao" />
+  <font file="江城圆体 700W_江城圆体.ttf" regname="JiangChengYuanTi (TrueType)" display="江城圆体 700W" group="guanggao" />
+  <font file="江城尖刃黑_江城尖刃黑.ttf" regname="JiangChengJianRenHei (TrueType)" display="江城尖刃黑" group="guanggao" />
+  <font file="江城月湖体 400W_江城月湖体.ttf" regname="JiangChengYueHuTi (TrueType)" display="江城月湖体 400W" group="guanggao" />
+  <font file="江城月湖体 500W_江城月湖体.ttf" regname="JiangChengYueHuTi (TrueType)" display="江城月湖体 500W" group="guanggao" />
+  <font file="江城月湖体 600W_江城月湖体.ttf" regname="JiangChengYueHuTi (TrueType)" display="江城月湖体 600W" group="guanggao" />
+  <font file="江城正义体 200W_江城正义体.ttf" regname="JiangChengZhengYiTi (TrueType)" display="江城正义体 200W" group="guanggao" />
+  <font file="江城正义体 300W_江城正义体.ttf" regname="JiangChengZhengYiTi (TrueType)" display="江城正义体 300W" group="guanggao" />
+  <font file="江城正义体 400W_江城正义体.ttf" regname="JiangChengZhengYiTi (TrueType)" display="江城正义体 400W" group="guanggao" />
+  <font file="江城正义体 500W_江城正义体.ttf" regname="JiangChengZhengYiTi (TrueType)" display="江城正义体 500W" group="guanggao" />
+  <font file="江城正义体 600W_江城正义体.ttf" regname="JiangChengZhengYiTi (TrueType)" display="江城正义体 600W" group="guanggao" />
+  <font file="江城知音体 400W_江城知音体.ttf" regname="????? (TrueType)" display="江城知音体 400W" group="guanggao" />
+  <font file="江城知音体 500W_江城知音体.ttf" regname="????? (TrueType)" display="江城知音体 500W" group="guanggao" />
+  <font file="江城知音体 600W_江城知音体.ttf" regname="????? (TrueType)" display="江城知音体 600W" group="guanggao" />
+  <font file="JasonHandwriting1-ExtraLight_清松手写体.ttf" regname="JasonHandWriting1 (TrueType)" display="JasonHandwriting1-ExtraLight" group="shouxie" />
+  <font file="JasonHandwriting1-Light_清松手写体.ttf" regname="JasonHandWriting1 (TrueType)" display="JasonHandwriting1-Light" group="shouxie" />
+  <font file="JasonHandwriting1-Medium_清松手写体.ttf" regname="JasonHandWriting1 (TrueType)" display="JasonHandwriting1-Medium" group="shouxie" />
+  <font file="JasonHandwriting1-Regular_清松手写体.ttf" regname="JasonHandWriting1 (TrueType)" display="JasonHandwriting1-Regular" group="shouxie" />
+  <font file="JasonHandwriting1-SemiBold_清松手写体.ttf" regname="JasonHandWriting1 (TrueType)" display="JasonHandwriting1-SemiBold" group="shouxie" />
+  <font file="JasonHandwriting2-ExtraLight_清松手写体.ttf" regname="JasonHandwriting2 (TrueType)" display="JasonHandwriting2-ExtraLight" group="shouxie" />
+  <font file="JasonHandwriting2-Light_清松手写体.ttf" regname="JasonHandwriting2 (TrueType)" display="JasonHandwriting2-Light" group="shouxie" />
+  <font file="JasonHandwriting2-Medium_清松手写体.ttf" regname="JasonHandwriting2 (TrueType)" display="JasonHandwriting2-Medium" group="shouxie" />
+  <font file="JasonHandwriting2-Regular_清松手写体.ttf" regname="JasonHandwriting2 (TrueType)" display="JasonHandwriting2-Regular" group="shouxie" />
+  <font file="JasonHandwriting2-SemiBold_清松手写体.ttf" regname="JasonHandwriting2 (TrueType)" display="JasonHandwriting2-SemiBold" group="shouxie" />
+  <font file="JasonHandwriting3-ExtraLight_清松手写体.ttf" regname="JasonHandwriting3 (TrueType)" display="JasonHandwriting3-ExtraLight" group="shouxie" />
+  <font file="演示佛系体_演示字体.ttf" regname="Slidefu (TrueType)" display="演示佛系体" group="guanggao" />
+  <font file="演示夏行楷_演示字体.ttf" regname="Slidexiaxing (TrueType)" display="演示夏行楷" group="guanggao" />
+  <font file="演示悠然小楷_演示字体.ttf" regname="slideyouran (TrueType)" display="演示悠然小楷" group="guanggao" />
+  <font file="演示春风楷_演示字体.ttf" regname="Slidechunfeng (TrueType)" display="演示春风楷" group="guanggao" />
+  <font file="演示秋鸿楷_演示字体.ttf" regname="Slideqiuhong (TrueType)" display="演示秋鸿楷" group="guanggao" />
+  <font file="点点像素体-圆形_点点像素.ttf" regname="?????-?? (TrueType)" display="点点像素体-圆形" group="pixian" />
+  <font file="点点像素体-方形_点点像素.ttf" regname="?????-?? (TrueType)" display="点点像素体-方形" group="pixian" />
+  <font file="点点像素体-菱形_点点像素.ttf" regname="?????-?? (TrueType)" display="点点像素体-菱形" group="pixian" />
+  <font file="胖胖猪肉体_猪肉胖胖体.otf" regname="07NikumaruFont (OpenType)" display="胖胖猪肉体" group="guanggao" />
+  <font file="猫啃网糖圆体(测试版)0.11_猫啃网糖圆体.ttf" regname="MaoKenTangYuan (beta) (TrueType)" display="猫啃网糖圆体(测试版)0.11" group="guanggao" />
+  <font file="Nyashi_猫猫朋友体.otf" regname="Nyashi (OpenType)" display="Nyashi" group="guanggao" />
+  <font file="Nyashi_猫猫朋友体.ttf" regname="Nyashi (TrueType)" display="Nyashi" group="guanggao" />
+  <font file="Nyashi_Friends_猫猫朋友体.ttf" regname="Nyashi Friends (TrueType)" display="Nyashi_Friends" group="guanggao" />
+  <font file="王汉宗中仿宋简_王汉宗自由字形42款.TTF" regname="HanWang FangSongMedium-Gb5 (TrueType)" display="王汉宗中仿宋简" group="guanggao" />
+  <font file="王汉宗中仿宋繁_王汉宗自由字形42款.TTF" regname="HanWangFangSongMedium (TrueType)" display="王汉宗中仿宋繁" group="guanggao" />
+  <font file="王汉宗中明体注音_王汉宗自由字形42款.TTF" regname="HanWangMingMediumChuIn (TrueType)" display="王汉宗中明体注音" group="guanggao" />
+  <font file="王汉宗中明体破音一_王汉宗自由字形42款.TTF" regname="HanWangMingMediumPoIn1 (TrueType)" display="王汉宗中明体破音一" group="guanggao" />
+  <font file="王汉宗中明体破音三_王汉宗自由字形42款.TTF" regname="HanWangMingMediumPoIn3 (TrueType)" display="王汉宗中明体破音三" group="guanggao" />
+  <font file="王汉宗中明体破音二_王汉宗自由字形42款.TTF" regname="HanWangMingMediumPoIn2 (TrueType)" display="王汉宗中明体破音二" group="guanggao" />
+  <font file="王汉宗中明体繁_王汉宗自由字形42款.TTF" regname="HanWangMingMedium (TrueType)" display="王汉宗中明体繁" group="guanggao" />
+  <font file="王汉宗中楷体注音_王汉宗自由字形42款.TTF" regname="HanWangKaiMediumChuIn (TrueType)" display="王汉宗中楷体注音" group="guanggao" />
+  <font file="王汉宗中楷体破音一_王汉宗自由字形42款.TTF" regname="HanWangKaiMediumPoIn1 (TrueType)" display="王汉宗中楷体破音一" group="guanggao" />
+  <font file="王汉宗中楷体破音三_王汉宗自由字形42款.TTF" regname="HanWangKaiMediumPoIn3 (TrueType)" display="王汉宗中楷体破音三" group="guanggao" />
+  <font file="王汉宗中楷体破音二_王汉宗自由字形42款.TTF" regname="HanWangKaiMediumPoIn2 (TrueType)" display="王汉宗中楷体破音二" group="guanggao" />
+  <font file="王汉宗中行书繁_王汉宗自由字形42款.TTF" regname="HanWangShinSuMedium (TrueType)" display="王汉宗中行书繁" group="guanggao" />
+  <font file="王汉宗中隶书繁_王汉宗自由字形42款.TTF" regname="HanWangLiSuMedium (TrueType)" display="王汉宗中隶书繁" group="guanggao" />
+  <font file="王汉宗中魏碑简_王汉宗自由字形42款.TTF" regname="HanWang WeiBeiMedium-Gb5 (TrueType)" display="王汉宗中魏碑简" group="guanggao" />
+  <font file="王汉宗仿宋体-标准_王汉宗自由字形42款.TTF" regname="HanWangWCL06 (TrueType)" display="王汉宗仿宋体-标准" group="guanggao" />
+  <font file="王汉宗勘亭流繁_王汉宗自由字形42款.TTF" regname="HanWangKanTan (TrueType)" display="王汉宗勘亭流繁" group="guanggao" />
+  <font file="王汉宗新潮体-波浪_王汉宗自由字形42款.TTF" regname="HanWangWCL01 (TrueType)" display="王汉宗新潮体-波浪" group="guanggao" />
+  <font file="王汉宗标楷体-空心_王汉宗自由字形42款.TTF" regname="HanWangWCL05 (TrueType)" display="王汉宗标楷体-空心" group="guanggao" />
+  <font file="王汉宗波卡体-空阴_王汉宗自由字形42款.TTF" regname="HanWangWCL03 (TrueType)" display="王汉宗波卡体-空阴" group="guanggao" />
+  <font file="王汉宗海报体-半天水_王汉宗自由字形42款.TTF" regname="HanWangWCL10 (TrueType)" display="王汉宗海报体-半天水" group="guanggao" />
+  <font file="王汉宗特圆体繁_王汉宗自由字形42款.TTF" regname="HanWangYenHeavy (TrueType)" display="王汉宗特圆体繁" group="guanggao" />
+  <font file="王汉宗特明体-标准_王汉宗自由字形42款.TTF" regname="HanWangWCL02 (TrueType)" display="王汉宗特明体-标准" group="guanggao" />
+  <font file="王汉宗特明体繁_王汉宗自由字形42款.TTF" regname="HanWangMingHeavy (TrueType)" display="王汉宗特明体繁" group="guanggao" />
+  <font file="王汉宗特黑体繁_王汉宗自由字形42款.TTF" regname="HanWangHeiHeavy (TrueType)" display="王汉宗特黑体繁" group="guanggao" />
+  <font file="王汉宗空叠圆繁_王汉宗自由字形42款.TTF" regname="HanWangKanDaYan (TrueType)" display="王汉宗空叠圆繁" group="guanggao" />
+  <font file="王汉宗粗圆体-双空_王汉宗自由字形42款.TTF" regname="HanWangWCL09 (TrueType)" display="王汉宗粗圆体-双空" group="guanggao" />
+  <font file="王汉宗粗明体繁_王汉宗自由字形42款.TTF" regname="HanWangMingBold (TrueType)" display="王汉宗粗明体繁" group="guanggao" />
+  <font file="王汉宗粗楷体简_王汉宗自由字形42款.TTF" regname="HanWang KaiBold-Gb5 (TrueType)" display="王汉宗粗楷体简" group="guanggao" />
+  <font file="王汉宗粗钢体-标准_王汉宗自由字形42款.TTF" regname="HanWangWCL07 (TrueType)" display="王汉宗粗钢体-标准" group="guanggao" />
+  <font file="王汉宗粗黑体-实阴_王汉宗自由字形42款.TTF" regname="HanWangWCL08 (TrueType)" display="王汉宗粗黑体-实阴" group="guanggao" />
+  <font file="王汉宗细圆体繁_王汉宗自由字形42款.TTF" regname="HanWangYenLight (TrueType)" display="王汉宗细圆体繁" group="guanggao" />
+  <font file="王汉宗细新宋简_王汉宗自由字形42款.TTF" regname="HanWang SinSongThin-Gb5 (TrueType)" display="王汉宗细新宋简" group="guanggao" />
+  <font file="王汉宗细明体繁_王汉宗自由字形42款.TTF" regname="HanWangMingLight (TrueType)" display="王汉宗细明体繁" group="guanggao" />
+  <font file="王汉宗细黑体繁_王汉宗自由字形42款.TTF" regname="HanWangHeiLight (TrueType)" display="王汉宗细黑体繁" group="guanggao" />
+  <font file="王汉宗综艺体-双空阴_王汉宗自由字形42款.TTF" regname="HanWangWCL04 (TrueType)" display="王汉宗综艺体-双空阴" group="guanggao" />
+  <font file="王汉宗综艺体繁_王汉宗自由字形42款.TTF" regname="HanWangZonYi (TrueType)" display="王汉宗综艺体繁" group="guanggao" />
+  <font file="王汉宗超明体繁_王汉宗自由字形42款.TTF" regname="HanWangMingBlack (TrueType)" display="王汉宗超明体繁" group="guanggao" />
+  <font file="王汉宗超黑体俏皮动物一_王汉宗自由字形42款.TTF" regname="HanWangGSolid06cut1 (TrueType)" display="王汉宗超黑体俏皮动物一" group="guanggao" />
+  <font file="王汉宗酷俪海报_王汉宗自由字形42款.TTF" regname="HanWangCC02 (TrueType)" display="王汉宗酷俪海报" group="guanggao" />
+  <font file="王汉宗酷正海报_王汉宗自由字形42款.TTF" regname="HanWangCC15 (TrueType)" display="王汉宗酷正海报" group="guanggao" />
+  <font file="王汉宗钢笔行楷繁_王汉宗自由字形42款.TTF" regname="HanWangGB06 (TrueType)" display="王汉宗钢笔行楷繁" group="guanggao" />
+  <font file="王汉宗颜楷体繁_王汉宗自由字形42款.TTF" regname="HanWangYanKai (TrueType)" display="王汉宗颜楷体繁" group="guanggao" />
+  <font file="站酷仓耳渔阳体-W01_站酷字体.ttf" regname="TsangerYuYangT (TrueType)" display="站酷仓耳渔阳体-W01" group="guanggao" />
+  <font file="站酷仓耳渔阳体-W02_站酷字体.ttf" regname="TsangerYuYangT (TrueType)" display="站酷仓耳渔阳体-W02" group="guanggao" />
+  <font file="站酷仓耳渔阳体-W03_站酷字体.ttf" regname="TsangerYuYangT (TrueType)" display="站酷仓耳渔阳体-W03" group="guanggao" />
+  <font file="站酷仓耳渔阳体-W04_站酷字体.ttf" regname="TsangerYuYangT (TrueType)" display="站酷仓耳渔阳体-W04" group="guanggao" />
+  <font file="站酷仓耳渔阳体-W05_站酷字体.ttf" regname="TsangerYuYangT (TrueType)" display="站酷仓耳渔阳体-W05" group="guanggao" />
+  <font file="站酷小薇LOGO体_站酷字体.otf" regname="xiaowei (OpenType)" display="站酷小薇LOGO体" group="guanggao" />
+  <font file="站酷庆科黄油体_站酷字体.ttf" regname="zcoolqingkehuangyouti (TrueType)" display="站酷庆科黄油体" group="guanggao" />
+  <font file="站酷快乐体_站酷字体.TTF" regname="HappyZcool-2016 (TrueType)" display="站酷快乐体" group="guanggao" />
+  <font file="站酷快乐体2016_站酷字体.ttf" regname="HappyZcool-2016 (TrueType)" display="站酷快乐体2016" group="guanggao" />
+  <font file="站酷意大利体01_站酷字体.TTF" regname="ZCOOL Addict Italic 01 (TrueType)" display="站酷意大利体01" group="guanggao" />
+  <font file="站酷意大利体02_站酷字体.TTF" regname="ZCOOL Addict Italic 02 (TrueType)" display="站酷意大利体02" group="guanggao" />
+  <font file="站酷文艺体_站酷字体.ttf" regname="zcoolwenyiti (TrueType)" display="站酷文艺体" group="guanggao" />
+  <font file="站酷酷黑_站酷字体.TTF" regname="HuXiaoBo_KuHei (TrueType)" display="站酷酷黑" group="guanggao" />
+  <font file="站酷酷黑体_站酷字体.ttf" regname="ZCOOL_KuHei (TrueType)" display="站酷酷黑体" group="guanggao" />
+  <font file="站酷高端黑_站酷字体.TTF" regname="huxiaobo-gdh (TrueType)" display="站酷高端黑" group="guanggao" />
+  <font file="站酷高端黑修订151105_站酷字体.ttf" regname="zcool-gdh (TrueType)" display="站酷高端黑修订151105" group="guanggao" />
+  <font file="素材集市康康体_素材集市.ttf" regname="sucaijishikangkangti (TrueType)" display="素材集市康康体" group="guanggao" />
+  <font file="素材集市酷方体_素材集市.ttf" regname="sucaijishikufangti (TrueType)" display="素材集市酷方体" group="guanggao" />
+  <font file="胡晓波男神体_胡晓波男神体.otf" regname="HuXiaoBo-NanShen (OpenType)" display="胡晓波男神体" group="guanggao" />
+  <font file="胡晓波真帅体_胡晓波真帅体.otf" regname="HuXiaoBo-ZhenShuai (OpenType)" display="胡晓波真帅体" group="guanggao" />
+  <font file="胡晓波骚包体_胡晓波骚包体.otf" regname="HuXiaoBao-SaoBao (OpenType)" display="胡晓波骚包体" group="guanggao" />
+  <font file="Amaranth Bold Italic_英文可商用字体75款.ttf" regname="Amaranth (TrueType)" display="Amaranth Bold Italic" group="english" />
+  <font file="Amaranth-Bold_英文可商用字体75款.ttf" regname="Amaranth (TrueType)" display="Amaranth-Bold" group="english" />
+  <font file="Amaranth-Italic_英文可商用字体75款.ttf" regname="Amaranth (TrueType)" display="Amaranth-Italic" group="english" />
+  <font file="Amaranth_英文可商用字体75款.otf" regname="Amaranth (OpenType)" display="Amaranth" group="english" />
+  <font file="Asap-BoldItalic_英文可商用字体75款.ttf" regname="Asap (TrueType)" display="Asap-BoldItalic" group="english" />
+  <font file="AsapCondensed-Bold_英文可商用字体75款.ttf" regname="Asap Condensed (TrueType)" display="AsapCondensed-Bold" group="english" />
+  <font file="AsapCondensed-BoldItalic_英文可商用字体75款.ttf" regname="Asap Condensed (TrueType)" display="AsapCondensed-BoldItalic" group="english" />
+  <font file="Bahiana-Regular_英文可商用字体75款.ttf" regname="Bahiana (TrueType)" display="Bahiana-Regular" group="english" />
+  <font file="Bangers-Regular_英文可商用字体75款.ttf" regname="Bangers (TrueType)" display="Bangers-Regular" group="english" />
+  <font file="Barrio-Regular_英文可商用字体75款.ttf" regname="Barrio (TrueType)" display="Barrio-Regular" group="english" />
+  <font file="Cabin-Bold_英文可商用字体75款.ttf" regname="Cabin (TrueType)" display="Cabin-Bold" group="english" />
+  <font file="Cabin-BoldItalic_英文可商用字体75款.ttf" regname="Cabin (TrueType)" display="Cabin-BoldItalic" group="english" />
+  <font file="Cabin-Italic_英文可商用字体75款.ttf" regname="Cabin (TrueType)" display="Cabin-Italic" group="english" />
+  <font file="Cabin-Medium_英文可商用字体75款.ttf" regname="Cabin (TrueType)" display="Cabin-Medium" group="english" />
+  <font file="Cabin-MediumItalic_英文可商用字体75款.ttf" regname="Cabin (TrueType)" display="Cabin-MediumItalic" group="english" />
+  <font file="Cabin-Regular_英文可商用字体75款.ttf" regname="Cabin (TrueType)" display="Cabin-Regular" group="english" />
+  <font file="Cabin-SemiBold_英文可商用字体75款.ttf" regname="Cabin (TrueType)" display="Cabin-SemiBold" group="english" />
+  <font file="Cabin-SemiBoldItalic_英文可商用字体75款.ttf" regname="Cabin (TrueType)" display="Cabin-SemiBoldItalic" group="english" />
+  <font file="CabinSketch-Regular_英文可商用字体75款.ttf" regname="Cabin Sketch (TrueType)" display="CabinSketch-Regular" group="english" />
+  <font file="CormorantSC-Light_英文可商用字体75款.ttf" regname="Cormorant SC (TrueType)" display="CormorantSC-Light" group="english" />
+  <font file="CormorantSC-Regular_英文可商用字体75款.ttf" regname="Cormorant SC (TrueType)" display="CormorantSC-Regular" group="english" />
+  <font file="CormorantUpright-Light_英文可商用字体75款.ttf" regname="Cormorant Upright (TrueType)" display="CormorantUpright-Light" group="english" />
+  <font file="Cuprum-Bold_英文可商用字体75款.ttf" regname="Cuprum (TrueType)" display="Cuprum-Bold" group="english" />
+  <font file="DancingScript-Regular_英文可商用字体75款.ttf" regname="Dancing Script (TrueType)" display="DancingScript-Regular" group="english" />
+  <font file="DidactGothic-Regular_英文可商用字体75款.ttf" regname="Didact Gothic (TrueType)" display="DidactGothic-Regular" group="english" />
+  <font file="Dolce Vita Heavy Bold_英文可商用字体75款.ttf" regname="Dolce Vita Heavy (TrueType)" display="Dolce Vita Heavy Bold" group="english" />
+  <font file="Dolce Vita Light_英文可商用字体75款.ttf" regname="Dolce Vita Light (TrueType)" display="Dolce Vita Light" group="english" />
+  <font file="Dolce Vita_英文可商用字体75款.ttf" regname="Dolce Vita (TrueType)" display="Dolce Vita" group="english" />
+  <font file="Droid Sans_英文可商用字体75款.ttf" regname="Droid Sans (TrueType)" display="Droid Sans" group="english" />
+  <font file="DroidSans-Bold_英文可商用字体75款.ttf" regname="Droid Sans (TrueType)" display="DroidSans-Bold" group="english" />
+  <font file="EncodeSans-Thin_英文可商用字体75款.ttf" regname="Encode Sans (TrueType)" display="EncodeSans-Thin" group="english" />
+  <font file="EncodeSansExpanded-Medium_英文可商用字体75款.ttf" regname="Encode Sans Expanded (TrueType)" display="EncodeSansExpanded-Medium" group="english" />
+  <font file="FiraSans-BlackItalic_英文可商用字体75款.ttf" regname="Fira Sans (TrueType)" display="FiraSans-BlackItalic" group="english" />
+  <font file="FiraSansCondensed-Thin_英文可商用字体75款.ttf" regname="Fira Sans Condensed (TrueType)" display="FiraSansCondensed-Thin" group="english" />
+  <font file="FirstShine-regular_英文可商用字体75款.ttf" regname="First Shine (TrueType)" display="FirstShine-regular" group="english" />
+  <font file="FirstShine-Thin_英文可商用字体75款.ttf" regname="First Shine (TrueType)" display="FirstShine-Thin" group="english" />
+  <font file="GemunuLibre-ExtraBold_英文可商用字体75款.ttf" regname="Gemunu Libre ExtraBold (TrueType)" display="GemunuLibre-ExtraBold" group="english" />
+  <font file="GemunuLibre-Light_英文可商用字体75款.ttf" regname="Gemunu Libre Light (TrueType)" display="GemunuLibre-Light" group="english" />
+  <font file="GemunuLibre-Regular_英文可商用字体75款.ttf" regname="Gemunu Libre (TrueType)" display="GemunuLibre-Regular" group="english" />
+  <font file="GemunuLibre-SemiBold_英文可商用字体75款.ttf" regname="Gemunu Libre SemiBold (TrueType)" display="GemunuLibre-SemiBold" group="english" />
+  <font file="Jura-Medium_英文可商用字体75款.ttf" regname="Jura (TrueType)" display="Jura-Medium" group="english" />
+  <font file="Manuale-Medium_英文可商用字体75款.ttf" regname="Manuale (TrueType)" display="Manuale-Medium" group="english" />
+  <font file="Manuale-SemiBold_英文可商用字体75款.ttf" regname="Manuale (TrueType)" display="Manuale-SemiBold" group="english" />
+  <font file="Merak-Free_英文可商用字体75款.otf" regname="Merak Free (OpenType)" display="Merak-Free" group="english" />
+  <font file="Montserrat-Black_英文可商用字体75款.ttf" regname="Montserrat (TrueType)" display="Montserrat-Black" group="english" />
+  <font file="Montserrat-BlackItalic_英文可商用字体75款.ttf" regname="Montserrat (TrueType)" display="Montserrat-BlackItalic" group="english" />
+  <font file="Montserrat-ExtraLight_英文可商用字体75款.otf" regname="Montserrat (OpenType)" display="Montserrat-ExtraLight" group="english" />
+  <font file="Montserrat-Light_英文可商用字体75款.otf" regname="Montserrat (OpenType)" display="Montserrat-Light" group="english" />
+  <font file="Montserrat-ThinItalic_英文可商用字体75款.ttf" regname="Montserrat (TrueType)" display="Montserrat-ThinItalic" group="english" />
+  <font file="MontserratAlternates-BlackItalic_英文可商用字体75款.ttf" regname="Montserrat Alternates (TrueType)" display="MontserratAlternates-BlackItalic" group="english" />
+  <font file="MontserratAlternates-Thin_英文可商用字体75款.ttf" regname="Montserrat Alternates (TrueType)" display="MontserratAlternates-Thin" group="english" />
+  <font file="Muli-ExtraBoldItalic_英文可商用字体75款.ttf" regname="Muli (TrueType)" display="Muli-ExtraBoldItalic" group="english" />
+  <font file="Muli-ExtraLight_英文可商用字体75款.ttf" regname="Muli (TrueType)" display="Muli-ExtraLight" group="english" />
+  <font file="Muli-LightItalic_英文可商用字体75款.ttf" regname="Muli (TrueType)" display="Muli-LightItalic" group="english" />
+  <font file="NISCRIPT-Regular_英文可商用字体75款.otf" regname="NISCRIPT (OpenType)" display="NISCRIPT-Regular" group="english" />
+  <font file="Nunito-Regular_英文可商用字体75款.ttf" regname="Nunito (TrueType)" display="Nunito-Regular" group="english" />
+  <font file="Oswald-Medium_英文可商用字体75款.ttf" regname="Oswald (TrueType)" display="Oswald-Medium" group="english" />
+  <font file="Pangolin-Regular_英文可商用字体75款.ttf" regname="Pangolin (TrueType)" display="Pangolin-Regular" group="english" />
+  <font file="PoiretOne-Regular_英文可商用字体75款.ttf" regname="Poiret One (TrueType)" display="PoiretOne-Regular" group="english" />
+  <font file="PostNoBillsColombo-ExtraBold_英文可商用字体75款.ttf" regname="Post No Bills Colombo ExtraBold (TrueType)" display="PostNoBillsColombo-ExtraBold" group="english" />
+  <font file="PostNoBillsJaffna-Bold_英文可商用字体75款.ttf" regname="Post No Bills Jaffna (TrueType)" display="PostNoBillsJaffna-Bold" group="english" />
+  <font file="PostNoBillsJaffna-Regular_英文可商用字体75款.ttf" regname="Post No Bills Jaffna (TrueType)" display="PostNoBillsJaffna-Regular" group="english" />
+  <font file="Railway_英文可商用字体75款.otf" regname="Railway (OpenType)" display="Railway" group="english" />
+  <font file="Roboto Bold_英文可商用字体75款.ttf" regname="Roboto (TrueType)" display="Roboto Bold" group="english" />
+  <font file="Roboto Thin_英文可商用字体75款.ttf" regname="Roboto (TrueType)" display="Roboto Thin" group="english" />
+  <font file="Roboto-LightItalic_英文可商用字体75款.ttf" regname="Roboto (TrueType)" display="Roboto-LightItalic" group="english" />
+  <font file="Roboto-Regular_英文可商用字体75款.ttf" regname="Roboto (TrueType)" display="Roboto-Regular" group="english" />
+  <font file="RopaSans-Italic_英文可商用字体75款.ttf" regname="Ropa Sans (TrueType)" display="RopaSans-Italic" group="english" />
+  <font file="Rubik-Black_英文可商用字体75款.ttf" regname="Rubik (TrueType)" display="Rubik-Black" group="english" />
+  <font file="Saira-Black_英文可商用字体75款.ttf" regname="Saira (TrueType)" display="Saira-Black" group="english" />
+  <font file="SairaCondensed-Thin_英文可商用字体75款.ttf" regname="Saira Condensed (TrueType)" display="SairaCondensed-Thin" group="english" />
+  <font file="Sansita-Black_英文可商用字体75款.ttf" regname="Sansita (TrueType)" display="Sansita-Black" group="english" />
+  <font file="SigmarOne-Regular_英文可商用字体75款.ttf" regname="Sigmar One (TrueType)" display="SigmarOne-Regular" group="english" />
+  <font file="SourceSerifPro-SemiBold_英文可商用字体75款.ttf" regname="Source Serif Pro (TrueType)" display="SourceSerifPro-SemiBold" group="english" />
+  <font file="YesevaOne-Regular_英文可商用字体75款.ttf" regname="Yeseva One (TrueType)" display="YesevaOne-Regular" group="english" />
+  <font file="OCR-B 10 BT（XP系统用）_行政机关办公常用字体.ttf" regname="OCR-B 10 BT (TrueType)" display="OCR-B 10 BT（XP系统用）" group="gongwen" />
+  <font file="ocr-b-10-pitch-bt（win7系统用）_行政机关办公常用字体.ttf" regname="OCR-B 10 BT (TrueType)" display="ocr-b-10-pitch-bt（win7系统用）" group="gongwen" />
+  <font file="装甲明朝体_装甲明朝体.TTF" regname="SoukouMincho (TrueType)" display="装甲明朝体" group="guanggao" />
+  <font file="LQXianEr_贤二体.ttf" regname="XianErTi (TrueType)" display="LQXianEr" group="shouxie" />
+  <font file="ResourceHanRoundedSC-Bold_资源圆体.ttf" regname="Resource Han Rounded SC (TrueType)" display="ResourceHanRoundedSC-Bold" group="guanggao" />
+  <font file="ResourceHanRoundedSC-ExtraLight_资源圆体.ttf" regname="Resource Han Rounded SC (TrueType)" display="ResourceHanRoundedSC-ExtraLight" group="guanggao" />
+  <font file="ResourceHanRoundedSC-Heavy_资源圆体.ttf" regname="Resource Han Rounded SC (TrueType)" display="ResourceHanRoundedSC-Heavy" group="guanggao" />
+  <font file="ResourceHanRoundedSC-Light_资源圆体.ttf" regname="Resource Han Rounded SC (TrueType)" display="ResourceHanRoundedSC-Light" group="guanggao" />
+  <font file="ResourceHanRoundedSC-Medium_资源圆体.ttf" regname="Resource Han Rounded SC (TrueType)" display="ResourceHanRoundedSC-Medium" group="guanggao" />
+  <font file="ResourceHanRoundedSC-Normal_资源圆体.ttf" regname="Resource Han Rounded SC (TrueType)" display="ResourceHanRoundedSC-Normal" group="guanggao" />
+  <font file="ResourceHanRoundedSC-Regular_资源圆体.ttf" regname="Resource Han Rounded SC (TrueType)" display="ResourceHanRoundedSC-Regular" group="guanggao" />
+  <font file="DMFT1541427649707_锐字真言.ttf" regname="ZhenyanGB (TrueType)" display="DMFT1541427649707" group="guanggao" />
+  <font file="阿朱泡泡体_阿朱泡泡体.ttf" regname="AZPPT_1_1436212_19 (TrueType)" display="阿朱泡泡体" group="guanggao" />
+  <font file="鸿雷板书简体-测试版_鸿雷板书简体.ttf" regname="HongLei (TrueType)" display="鸿雷板书简体-测试版" group="shouxie" />
+  <font file="qiji-combo_黄令东齐伋体.ttf" regname="QIJIC (TrueType)" display="qiji-combo" group="guanggao" />
+  <font file="江西拙楷2.0_黄煜臣江西拙楷.ttf" regname="jiangxizhuokai (TrueType)" display="江西拙楷2.0" group="shouxie" />
+</fonts>

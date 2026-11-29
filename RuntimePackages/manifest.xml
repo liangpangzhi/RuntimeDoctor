@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  离线运行库包清单
+  file     : 相对于本目录的文件路径，支持 * 通配符
+  args     : 静默安装参数
+  dllcopy  : true = 直接复制 DLL 到系统目录
+  target   : syswow64 / system32，配合 x86/x64 子目录使用
+-->
+<packages>
+
+  <!-- ========== Visual C++ 可再发行组件 ========== -->
+  <!-- VC++ 2005/2008/2012/2013 官方离线包已下架，其运行库 DLL 已打包进游戏 DLL 合集，
+       扫描时由 _vc_package() 重定向到 gamedll 修复，故不再保留指向不存在文件的死条目。 -->
+  <package id="vc2010_x86" name="VC++ 2010 SP1 (x86)" category="VC++" file="vc2010_x86.exe" args="/q" />
+  <package id="vc2010_x64" name="VC++ 2010 SP1 (x64)" category="VC++" file="vc2010_x64.exe" args="/q" />
+  <package id="vc2022_x86" name="VC++ 2015-2022 (x86)" category="VC++" file="vc_redist.x86.exe"
+           args="/install /quiet /norestart" />
+  <package id="vc2022_x64" name="VC++ 2015-2022 (x64)" category="VC++" file="vc_redist.x64.exe"
+           args="/install /quiet /norestart" />
+
+  <!-- ========== .NET Framework（含完整离线包，可脱离 Windows 更新安装） ========== -->
+  <!-- 3.5 SP1 完整包内含 2.0/3.0，可独立安装；enable-net35.cmd 用于 Win10/11 可选功能 -->
+  <package id="net20" name=".NET Framework 2.0/3.0 (含于 3.5 SP1 完整包)" category=".NET"
+           file="dotnetfx35.exe" args="/q /norestart" />
+  <package id="net35" name=".NET Framework 3.5 (Win10/11 可选功能)" category=".NET"
+           file="enable-net35.cmd" args="" />
+  <package id="net35full" name=".NET Framework 3.5 SP1 完整离线包" category=".NET"
+           file="dotnetfx35.exe" args="/q /norestart" />
+  <package id="net48" name=".NET Framework 4.8 离线安装包" category=".NET"
+           file="NDP48-x86-x64-AllOS-ENU.exe" args="/q /norestart" />
+
+  <!-- ========== .NET 6/7/8/9 桌面运行时 Desktop Runtime（x64 + x86） ========== -->
+  <package id="dotnet6desktop_x64" name=".NET 6 Desktop Runtime (x64)" category=".NET"
+           file="windowsdesktop-runtime-6.0-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet6desktop_x86" name=".NET 6 Desktop Runtime (x86)" category=".NET"
+           file="windowsdesktop-runtime-6.0-win-x86.exe" args="/install /quiet /norestart" />
+  <package id="dotnet7desktop_x64" name=".NET 7 Desktop Runtime (x64)" category=".NET"
+           file="windowsdesktop-runtime-7.0-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet7desktop_x86" name=".NET 7 Desktop Runtime (x86)" category=".NET"
+           file="windowsdesktop-runtime-7.0-win-x86.exe" args="/install /quiet /norestart" />
+  <package id="dotnet8desktop_x64" name=".NET 8 Desktop Runtime (x64)" category=".NET"
+           file="windowsdesktop-runtime-8.0-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet8desktop_x86" name=".NET 8 Desktop Runtime (x86)" category=".NET"
+           file="windowsdesktop-runtime-8.0-win-x86.exe" args="/install /quiet /norestart" />
+  <package id="dotnet9desktop_x64" name=".NET 9 Desktop Runtime (x64)" category=".NET"
+           file="windowsdesktop-runtime-9.0-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet9desktop_x86" name=".NET 9 Desktop Runtime (x86)" category=".NET"
+           file="windowsdesktop-runtime-9.0-win-x86.exe" args="/install /quiet /norestart" />
+
+  <!-- ========== .NET 6/7/8/9 核心运行时 Microsoft.NETCore.App（x64 + x86） ========== -->
+  <package id="dotnet6core_x64" name=".NET 6 Runtime (x64)" category=".NET"
+           file="dotnet-runtime-6.0-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet6core_x86" name=".NET 6 Runtime (x86)" category=".NET"
+           file="dotnet-runtime-6.0-win-x86.exe" args="/install /quiet /norestart" />
+  <package id="dotnet7core_x64" name=".NET 7 Runtime (x64)" category=".NET"
+           file="dotnet-runtime-7.0-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet7core_x86" name=".NET 7 Runtime (x86)" category=".NET"
+           file="dotnet-runtime-7.0-win-x86.exe" args="/install /quiet /norestart" />
+  <package id="dotnet8core_x64" name=".NET 8 Runtime (x64)" category=".NET"
+           file="dotnet-runtime-8.0-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet8core_x86" name=".NET 8 Runtime (x86)" category=".NET"
+           file="dotnet-runtime-8.0-win-x86.exe" args="/install /quiet /norestart" />
+  <package id="dotnet9core_x64" name=".NET 9 Runtime (x64)" category=".NET"
+           file="dotnet-runtime-9.0-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet9core_x86" name=".NET 9 Runtime (x86)" category=".NET"
+           file="dotnet-runtime-9.0-win-x86.exe" args="/install /quiet /norestart" />
+
+  <!-- ========== 游戏常用 DLL 合集（按架构部署，共 84 个/架构） ==========
+       包含：D3DX9 24-43、D3DX10 33-43、D3DX11 42-43、D3DCompiler 33-43/47、
+             XInput 1.1-1.4/9.1.0、XAudio2 0-9、DDraw/DInput/DSound/D3DXOf、
+             VC++ msvcp60/100/110/120/140 系列、msvcr100/110/120、
+             vcruntime140 系列、concrt140、vccorlib110/120/140
+  -->
+  <package id="directxdll_x86" name="游戏常用 DLL 合集 (x86, 84 个)" category="游戏DLL"
+           file="Dlls\x86\*.dll" args="" dllcopy="true" target="syswow64" />
+  <package id="directxdll_x64" name="游戏常用 DLL 合集 (x64, 84 个)" category="游戏DLL"
+           file="Dlls\x64\*.dll" args="" dllcopy="true" target="system32" />
+
+  <!-- ========== 游戏周边运行库（OpenAL / XNA / WebView2 / .NET 10） ========== -->
+  <package id="openal" name="OpenAL 音频运行库" category="游戏运行库"
+           file="oalinst.exe" args="/S /norestart" />
+  <package id="xna" name="XNA Framework 4.0 运行库" category="游戏运行库"
+           file="install-xna.cmd" args="" />
+  <package id="webview2" name="Microsoft WebView2 运行时 (x64)" category="游戏运行库"
+           file="MicrosoftEdgeWebView2RuntimeInstallerX64.exe" args="/silent /install" />
+  <package id="dotnet10desktop_x64" name=".NET 10 Desktop Runtime (x64)" category=".NET"
+           file="windowsdesktop-runtime-10.0.5-win-x64.exe" args="/install /quiet /norestart" />
+  <package id="dotnet10desktop_x86" name=".NET 10 Desktop Runtime (x86)" category=".NET"
+           file="windowsdesktop-runtime-10.0.5-win-x86.exe" args="/install /quiet /norestart" />
+
+  <!-- ========== DirectX 官方完整运行时 ==========
+       微软 DirectX End-User Runtime (June 2010)：包含全部 DX9 时代并排组件
+       （D3DX9/10/11、XInput、XAudio 2.7、XACT、Managed DirectX 等）。
+       install-dx9.cmd 先自解压到 DXSETUP 再静默运行 dxsetup /silent。
+       注意：DX11/DX12 核心（d3d11/d3d12/dxgi 等）为 Windows 系统组件，
+       微软无独立再分发安装包，扫描仅检测其在位状态。 -->
+  <package id="directx9" name="DirectX 9.0c 完整运行时 (June 2010 官方包)" category="DirectX"
+           file="install-dx9.cmd" args="" />
+
+</packages>

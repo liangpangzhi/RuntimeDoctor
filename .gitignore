@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build/
+dist/
+RuntimePackages/*.exe
+RuntimePackages/*.msi
+RuntimePackages/*.cab
+RuntimePackages/*.ttf
+RuntimePackages/*.otf
+RuntimePackages/*.ttc
+RuntimePackages/Fonts/
+RuntimePackages/Dlls/
+RuntimePackages/NetFx3/
+RuntimePackages/backup_vc/
+RuntimeDoctor.exe
+*.zip
